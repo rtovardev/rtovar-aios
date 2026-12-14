@@ -63,7 +63,7 @@ Si sobra tiempo, repite con una segunda app.
 
 Crea o actualiza `memory/wiki/conexiones.md` con: qué apps están conectadas, la fecha y para qué las usa. **Sin claves ni correos.** Enlázala desde `memory/index.md`.
 
-Cierra con: «Prueba `/brief` para ver tu día».
+Cierra con: «Listo. Ya puedes pedirme en español lo que necesites consultar en esa app, por ejemplo “qué tengo hoy en mi calendario”».
 
 ## Plan B · sin MCP
 

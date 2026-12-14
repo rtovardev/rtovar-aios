@@ -12,7 +12,7 @@ Todo lo que el agente debe recordar entre conversaciones está aquí, enlazado. 
 
 ## Cómo crecer esto
 
-Cuando aparezca algo que valga la pena recordar, pide «guarda esto en memoria», o corre `/cerrar-sesion` al terminar el día. El agente crea la página en `wiki/`, la enlaza aquí y te dice qué guardó.
+Cuando aparezca algo que valga la pena recordar, pide «guarda esto en memoria». El agente crea la página en `wiki/`, la enlaza aquí y te dice qué guardó.
 
 **Qué sí guardar:** decisiones y por qué se tomaron · datos estables (horarios, fórmulas, requisitos de un profesor) · cómo funciona algo que te costó entender · el estado de un proyecto.
 

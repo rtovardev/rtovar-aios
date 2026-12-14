@@ -52,46 +52,46 @@ Sin git: botón verde **Code → Download ZIP**, descomprime y abre OpenCode den
 
 Una pregunta a la vez. Al terminar, `AGENTS.md` tiene tus datos, hay una carpeta por materia y tu memoria tiene su primera página.
 
-### 4. Pídele que se audite
+### 4. Conecta tus apps (opcional)
 
 ```
-/audit
+/conectar
 ```
 
-Te da un puntaje sobre 100 y tres mejoras. Aplica una (el audit puede hacerlo por ti, siempre con tu permiso) y vuelve a correrlo.
+Te guía paso a paso para conectar tu calendario, correo o GitHub a través de Composio.
 
-## Después
+## Siguiente nivel: instala skills reales
 
-| Cuando quieras… | Corre |
-|---|---|
-| Conectar tu calendario, correo o GitHub | `/conectar` |
-| Saber qué tienes hoy | `/brief` |
-| Convertir algo que repites en una skill | `/crear-skill` |
-| Aprender un tema en varias sesiones | `/teach` |
-| Que te interrogue un plan | `/grill-me` |
-| Guardar lo de hoy antes de cerrar | `/cerrar-sesion` |
+Esta plantilla trae solo 3 skills base para arrancar (`conoceme`, `guardar-en-memoria` y `conectar`), sin copias desactualizadas de terceros. Cuando quieras ampliar lo que hace tu agente, instala skills mantenidas directamente desde sus repositorios:
 
-No hace falta escribir el comando: pide lo que quieres en español («qué tengo hoy», «resume esta clase») y el agente elige la skill por su descripción.
+```bash
+# Productividad más allá del código (align, /finish, recap-session, /tend-skills)
+npx skills@latest add rtovardev/skills
+
+# Si programas: código, pruebas y arquitectura
+npx skills@latest add mattpocock/skills
+```
+
+Ver [SKILLS.md](SKILLS.md) para el detalle de las skills incluidas y las recomendadas. Si buscas los materiales de los talleres, están en [rtovardev/talleres](https://github.com/rtovardev/talleres).
 
 ### Para que crezca contigo
 
 - **Hoy:** mete material tuyo (los PDF de una materia en `universidad/`). Un sistema vacío es una carpeta bonita.
-- **Esta semana:** úsalo para una entrega real.
-- **Cada dos semanas:** `/audit` y aplica una mejora.
-- **La tercera vez que hagas algo:** `/crear-skill`.
+- **Esta semana:** úsalo para una entrega real y pídele «guarda esto en memoria» cuando salga una decisión o dato que importe conservar.
+- **Cuando quieras más capacidades:** instala las skills que uses de `rtovardev/skills` o `mattpocock/skills`.
 
 ## Seguridad
 
 - Los permisos de `opencode.json` piden tu aprobación antes de editar archivos, correr comandos o usar herramientas externas. No abras OpenCode con `--yolo`.
 - Antes de aprobar una acción externa, lee su nombre. Si dice SEND, CREATE, UPDATE o DELETE, piénsalo dos veces.
-- Tu clave de Composio va en una variable de entorno (`COMPOSIO_CONSUMER_KEY`), nunca en un archivo del repo. `/audit` revisa que no haya claves sueltas.
+- Tu clave de Composio va en una variable de entorno (`COMPOSIO_CONSUMER_KEY`), nunca en un archivo del repo.
 - Si vas a subir tu sistema a GitHub, hazlo en un repo **privado**: tu memoria es tuya.
 
 ## Otros harnesses
 
 | Harness | Contexto | Skills | Comandos |
 |---|---|---|---|
-| OpenCode 1 | `AGENTS.md` + `memory/index.md` (por `opencode.json`) | `.agents/skills/` | `.opencode/commands/` (`/conoceme`, `/audit`…) |
+| OpenCode 1 | `AGENTS.md` + `memory/index.md` (por `opencode.json`) | `.agents/skills/` | `.opencode/commands/` (`/conoceme`, `/conectar`) |
 | Codex | `AGENTS.md` | `.agents/skills/` | `$conoceme` o `/skills` |
 | Claude Code | `CLAUDE.md` → `@AGENTS.md` | `.claude/skills/` (enlace a `.agents/skills/`) | `/conoceme` |
 
@@ -109,10 +109,10 @@ mi-sistema/
 ├── universidad/         una carpeta por materia
 ├── proyectos/           uno por carpeta, con NOTAS.md
 ├── entregables/         lo terminado
-├── .agents/skills/      las skills
+├── .agents/skills/      las 3 skills base
 └── .opencode/commands/  los /comandos de OpenCode
 ```
 
 ## Licencia
 
-MIT. Las skills `teach`, `grilling`, `grill-me` y `research` son de sus autores, también con licencia MIT: ver [THIRD_PARTY.md](THIRD_PARTY.md).
+MIT.
