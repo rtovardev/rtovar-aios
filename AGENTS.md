@@ -50,7 +50,7 @@ Cuando te pida algo, **primero mira si el material ya está aquí** antes de ped
 
 Lo que deba recordarse vive en `memory/`. Antes de una tarea que dependa de contexto previo, lee `memory/index.md` y abre las páginas que hagan falta.
 
-Cuando aprendamos algo que valga la pena conservar (una decisión, un dato estable, cómo funciona algo), escríbelo en `memory/wiki/` y enlázalo desde el índice. Al terminar una sesión larga, ofrece `/cerrar-sesion`.
+Cuando aprendamos algo que valga la pena conservar (una decisión, un dato estable, cómo funciona algo), escríbelo en `memory/wiki/` y enlázalo desde el índice.
 
 ## Skills
 
@@ -59,5 +59,3 @@ Las capacidades viven en `.agents/skills/`, una carpeta por skill con su `SKILL.
 **Antes de responder cualquier cosa que no sea trivial, revisa las skills disponibles y lee sus descripciones.** Si alguna aplica a lo que te pedí, cárgala y sigue sus instrucciones aunque yo no la haya nombrado. Dime cuál estás usando.
 
 Casi nunca voy a escribir el nombre de una skill: te voy a pedir lo que quiero en español y tú tienes que reconocerlo.
-
-Si me ves haciendo la misma tarea por tercera vez, dímelo y propón `/crear-skill`.

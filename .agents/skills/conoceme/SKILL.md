@@ -47,8 +47,8 @@ Cuatro líneas:
 
 - Qué quedó escrito y dónde.
 - Qué le falta meter: material propio (PDF, apuntes) en `universidad/`.
-- Su primera skill candidata, con la tarea de la pregunta 6: «cuando quieras, corre `/crear-skill`».
-- El siguiente paso: `/audit` para ver cómo quedó.
+- Su primera tarea candidata a automatizar (pregunta 6), que ya quedó anotada en `memory/wiki/perfil.md`.
+- El siguiente paso: `/conectar` si quiere enlazar calendario, correo o GitHub, o instalar más skills siguiendo `SKILLS.md`.
 
 ## Reglas
 
