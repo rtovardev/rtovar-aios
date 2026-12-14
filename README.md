@@ -2,6 +2,8 @@
 
 Una carpeta donde tu agente de IA sabe quién eres, recuerda lo que importa y sabe hacer lo que le enseñes. Funciona con [OpenCode](https://opencode.ai) (gratis, de código abierto), Codex y Claude Code.
 
+> **¿Ya usas Claude Code, Codex u otro agente?** No necesitas clonar esta plantilla. Instala [rtovardev/skills](https://github.com/rtovardev/skills) con `npx skills@latest add rtovardev/skills`, abre una carpeta vacía y escribe `/setup-aios`: te entrevista y arma tu sistema a tu medida. Esta plantilla es la del taller, lista para empezar con OpenCode gratis.
+
 ## Qué es un sistema operativo de IA
 
 Un chat empieza de cero cada vez. Este sistema acumula, en tres capas de texto plano:
@@ -112,6 +114,10 @@ mi-sistema/
 ├── .agents/skills/      las 3 skills base
 └── .opencode/commands/  los /comandos de OpenCode
 ```
+
+## Dudas y comentarios
+
+Es un proyecto abierto y lo mantengo yo. Si algo no te funciona o tienes una idea, [abre un issue](https://github.com/rtovardev/rtovar-aios/issues). Quita antes tus datos privados: los issues son públicos. Cada cambio que proponga la comunidad lo reviso y lo fusiono a mano.
 
 ## Licencia
 

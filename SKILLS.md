@@ -18,7 +18,7 @@ Cuando quieras añadir capacidades reales sin arrastrar copias desactualizadas, 
 
 ### 1. Productividad más allá del código — [rtovardev/skills](https://github.com/rtovardev/skills)
 
-Skills para acordar trabajo, cerrarlo, recapitular sesiones y mantener tus propias skills (`align`, `/finish`, `recap-session`, `/tend-skills`):
+Skills para acordar trabajo, cerrarlo, recapitular sesiones y documentar lo que vale la pena, y para mantener limpios tu memoria y tu set de skills (`align`, `/finish`, `recap-session`, `document-work`, `/tend-aios`, `/tend-skills`):
 
 ```bash
 npx skills@latest add rtovardev/skills
